@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html class="no-js" lang="en-US">
   <head>
-    <!-- Global site tag (gtag.js) - Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-180296350-1"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JQW02C8QD0"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
-      gtag('config', 'UA-180296350-1');
+      gtag('config', 'G-JQW02C8QD0');
     </script>
 
     
@@ -37,7 +37,7 @@
     <link rel="preload" href="https://rsms.me/inter/inter.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://rsms.me/inter/inter.css"></noscript>
 
-    <script src="https://cdn.jsdelivr.net/gh/alpinejs/alpine@v2.7.0/dist/alpine.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.6/dist/cdn.min.js" defer></script>
   </head>
   <body>
 
@@ -45,7 +45,7 @@
 <div class="fixed w-full top-0 z-10">
   <div x-data="{ mobileMenuOpen: false }" class="relative bg-uvic-dark-blue border-black border-b shadow-md">
     <div class="relative p-6">
-      <div class="max-w-screen-xl mx-auto px-2 sm:px-4">
+      <div class="max-w-7xl mx-auto px-2 sm:px-4">
         <nav class="relative flex items-center justify-between sm:h-10 lg:justify-center">
           <div class="flex items-center flex-1 lg:absolute lg:inset-y-0 lg:left-0">
             <div class="flex items-center justify-between w-full lg:w-auto">
@@ -53,7 +53,7 @@
                 Templeman Lab
               </a>
               <div class="-mr-2 flex items-center lg:hidden">
-                <button @click="mobileMenuOpen = true" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-white hover:text-gray-600 hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-600 transition duration-150 ease-in-out" id="main-menu" aria-label="Main menu" aria-haspopup="true">
+                <button @click="mobileMenuOpen = true" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-white hover:text-gray-600 hover:bg-gray-100 focus:outline-hidden focus:bg-gray-100 focus:text-gray-600 transition duration-150 ease-in-out" id="main-menu" aria-label="Main menu" aria-haspopup="true">
                   <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
                   </svg>
@@ -73,13 +73,13 @@
 
       <div class="absolute top-0 inset-x-0 p-2 transition transform origin-top-right lg:hidden" x-show="mobileMenuOpen" x-description="Mobile menu, show/hide based on menu open state." x-transition:enter="duration-150 ease-out" x-transition:enter-start="opacity-0 scale-95" x-transition:enter-end="opacity-100 scale-100" x-transition:leave="duration-100 ease-in" x-transition:leave-start="opacity-100 scale-100" x-transition:leave-end="opacity-0 scale-95">
         <div class="rounded-lg shadow-md">
-          <div class="rounded-lg bg-white shadow-xs overflow-hidden" role="menu" aria-orientation="vertical" aria-labelledby="main-menu">
+          <div class="rounded-lg bg-white overflow-hidden" role="menu" aria-orientation="vertical" aria-labelledby="main-menu">
             <div class="px-5 pt-4 flex items-center justify-between">
               <div class="font-bold">
                 <a href="/">Templeman Lab</a>
               </div>
               <div class="-mr-2">
-                <button @click="mobileMenuOpen = false" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:bg-gray-100 focus:text-gray-500 transition duration-150 ease-in-out" aria-label="Close menu">
+                <button @click="mobileMenuOpen = false" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-hidden focus:bg-gray-100 focus:text-gray-500 transition duration-150 ease-in-out" aria-label="Close menu">
                   <svg class="h-6 w-6" stroke="currentColor" fill="none" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
                   </svg>
@@ -87,11 +87,11 @@
               </div>
             </div>
             <div class="px-2 pt-2 pb-3">
-              <a href="/research" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-none focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Research</a>
-              <a href="/people" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-none focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">People</a>
-              <a href="/publications" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-none focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Publications</a>
-              <a href="/join-us" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-none focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Join Us</a>
-              <a href="/contact" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-none focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Contact</a>
+              <a href="/research" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-hidden focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Research</a>
+              <a href="/people" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-hidden focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">People</a>
+              <a href="/publications" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-hidden focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Publications</a>
+              <a href="/join-us" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-hidden focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Join Us</a>
+              <a href="/contact" class="mt-1 block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 focus:outline-hidden focus:text-gray-900 focus:bg-gray-50 transition duration-150 ease-in-out" role="menuitem">Contact</a>
             </div>
           </div>
         </div>
@@ -100,7 +100,7 @@
   </div>
 </div>
 
-<main class="mt-10 mx-auto max-w-screen-xl px-4 sm:mt-12 sm:px-6 md:mt-16">
+<main class="mt-10 mx-auto max-w-7xl px-4 sm:mt-12 sm:px-6 md:mt-16">
   <div class="text-center">
     <h1
       class="text-4xl tracking-tight leading-10 font-extrabold text-gray-900 sm:text-5xl sm:leading-none md:text-5xl"
@@ -110,7 +110,7 @@
   </div>
 </main>
 
-<div class="mx-auto py-10 px-4 max-w-screen-xl sm:px-6 lg:px-8">
+<div class="mx-auto py-10 px-4 max-w-7xl sm:px-6 lg:px-8">
   <div class="prose mx-auto">
     <p>
       The Templeman Lab is currently recruiting motivated undergraduate and
@@ -174,7 +174,7 @@
 </div>
 
 
-<footer class="max-w-screen-xl mx-auto pt-24 pb-8 px-4 sm:px-6 lg:px-8">
+<footer class="max-w-7xl mx-auto pt-24 pb-8 px-4 sm:px-6 lg:px-8">
   <div class="flex justify-center space-x-6 md:order-2">
     <a href="https://github.com/templemanlab" class="text-gray-400 hover:text-gray-500">
       <span class="sr-only">GitHub</span>
